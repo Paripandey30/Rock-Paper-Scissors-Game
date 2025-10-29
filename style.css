@@ -1,0 +1,166 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Header */
+h1 {
+  background-color: #081b31;
+  color: #fff;
+  height: 5rem;
+  line-height: 5rem;
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+/* Choice buttons */
+.choice {
+  height: 165px;
+  width: 165px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease; /* Smooth animation */
+}
+
+.choice:hover {
+  cursor: pointer;
+  background-color: #081b31;
+  transform: scale(1.1); /* Zoom effect */
+  box-shadow: 0 0 20px rgba(8, 27, 49, 0.5); /* Glow shadow */
+}
+
+/* Choice images */
+img {
+  height: 150px;
+  width: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+}
+
+.choice:hover img {
+  transform: rotate(10deg); /* Small rotate on hover */
+}
+
+/* Choices container */
+.choices {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  margin-top: 5rem;
+  flex-wrap: wrap; /* Responsive wrap */
+}
+
+/* Scoreboard */
+.score-board {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  margin-top: 3rem;
+  gap: 5rem;
+  flex-wrap: wrap; /* For small screens */
+}
+
+#user-score,
+#comp-score {
+  font-size: 4rem;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#user-score:hover,
+#comp-score:hover {
+  transform: scale(1.1);
+  color: #081b31;
+}
+
+/* Message area */
+.msg-container {
+  margin-top: 5rem;
+}
+
+#msg {
+  background-color: #081b31;
+  color: #fff;
+  font-size: 2rem;
+  display: inline-block;
+  padding: 1rem 2rem;
+  border-radius: 1rem;
+  transition: all 0.3s ease;
+}
+
+#msg:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(8, 27, 49, 0.5);
+}
+
+/* ✅ Responsive Design */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 1.6rem;
+    height: 4rem;
+    line-height: 4rem;
+  }
+
+  .choices {
+    gap: 2rem;
+    margin-top: 3rem;
+  }
+
+  .choice {
+    height: 130px;
+    width: 130px;
+  }
+
+  img {
+    height: 110px;
+    width: 110px;
+  }
+
+  .score-board {
+    gap: 3rem;
+    font-size: 1.5rem;
+  }
+
+  #user-score,
+  #comp-score {
+    font-size: 3rem;
+  }
+
+  #msg {
+    font-size: 1.4rem;
+    padding: 0.8rem 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.4rem;
+  }
+
+  .choices {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .choice {
+    height: 110px;
+    width: 110px;
+  }
+
+  img {
+    height: 90px;
+    width: 90px;
+  }
+
+  #msg {
+    font-size: 1.2rem;
+    margin-bottom: 4rem;
+  }
+}
